@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PhishLens dataset and local resources
+data/raw/
+data/interim/
+data/processed/
+
+All_Features_threshold90.xlsx
+Mapping_File.xlsx
+Data_Dictionary.xlsx
+feature extractor.zip
+Readme.docx
+All_HTML/
+All_HTML.zip
+
+# Local model experiments and checkpoints
+models/checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
