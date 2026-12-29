@@ -27,3 +27,19 @@ Download the following resources from the official CompPhish V4 dataset:
 The archived raw HTML collection is not required because the extracted HTML features are already available in `All_Features_threshold90.xlsx`.
 
 The original feature and mapping files are excluded from this public repository because they contain raw URLs.
+
+## Dataset Split
+
+All group members use the same `split_reference.csv` file.
+
+| Split | Records |
+|---|---:|
+| Training | 9,453 |
+| Validation | 3,087 |
+| Testing | 2,818 |
+| Total | 15,358 |
+
+These counts are before data cleaning.
+
+The dataset is split by website to prevent site overlap.
+The test set is reserved for final evaluation.
